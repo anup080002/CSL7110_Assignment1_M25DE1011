@@ -1,0 +1,5 @@
+pyspark==3.5.8
+numpy<2
+setuptools
+wheel
+packaging
